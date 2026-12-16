@@ -1,0 +1,10 @@
+# Datasets are downloaded by the notebooks themselves
+*.zip
+*.csv
+*.tsv
+*.tsv.*
+BX-*
+cats_and_dogs/
+__MACOSX/
+__pycache__/
+.ipynb_checkpoints/
